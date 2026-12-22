@@ -9,6 +9,14 @@ WGU Cloud Computing student and aspiring Cloud Engineer relentlessly honing skil
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=seabebop&label=Profile%20views&color=0e75b6&style=flat" alt="seabebop" /> </p>
 
+## Agentic Projects
+### [December 2026 Hackathon Top 20% of 4550 Finalist](https://github.com/SeaBebop/campaign-allocation-agent)  <br>
+- [x] **Documentation updated**
+- [x] **Tested locally** – Works on my machine
+### [Practical RAG Lab](https://github.com/SeaBebop/rag-pipeline-lab)  <br>
+- [x] **Documentation updated**
+- [x] **Tested locally** – Works on my machine
+- [x] **Dashboard Website** 
   ## Cybersecurity Projects
 ### [Splunk SIEM Detection Lab: MITRE ATT&CK Simulations](https://github.com/SeaBebop/Splunk-SIEM-Home-Lab)  <br>
 - [x] **Documentation updated**

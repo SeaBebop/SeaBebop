@@ -17,7 +17,7 @@ WGU Cloud Computing student and aspiring Cloud Engineer relentlessly honing skil
 - [x] **Documentation updated**
 - [x] **Tested locally** – Works on my machine
 - [x] **Dashboard Website** 
-  ## Cybersecurity Projects
+## Cybersecurity Projects
 ### [Splunk SIEM Detection Lab: MITRE ATT&CK Simulations](https://github.com/SeaBebop/Splunk-SIEM-Home-Lab)  <br>
 - [x] **Documentation updated**
 - [x] **Tested locally** – Works on my machine

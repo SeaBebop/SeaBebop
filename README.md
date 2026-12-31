@@ -16,7 +16,10 @@ Finally have time to relax and practice once again :D
 ### [Practical RAG Lab](https://github.com/SeaBebop/rag-pipeline-lab)  <br>
 - [x] **Documentation updated**
 - [x] **Tested locally** – Works on my machine
-- [x] **Dashboard Website** 
+- [x] **Dashboard Website**
+### [Agent Fleet Langraph Lab]https://github.com/SeaBebop/agent-fleet-plugin()  <br>
+- [x] **Documentation updated**
+- [x] **Tested locally** – Works on my machine
 ## Cybersecurity Projects
 ### [Splunk SIEM Detection Lab: MITRE ATT&CK Simulations](https://github.com/SeaBebop/Splunk-SIEM-Home-Lab)  <br>
 - [x] **Documentation updated**

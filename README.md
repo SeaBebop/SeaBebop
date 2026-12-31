@@ -17,7 +17,7 @@ Finally have time to relax and practice once again :D
 - [x] **Documentation updated**
 - [x] **Tested locally** – Works on my machine
 - [x] **Dashboard Website**
-### [Agent Fleet Langraph Lab]https://github.com/SeaBebop/agent-fleet-plugin()  <br>
+### [Agent Fleet Langraph Lab](https://github.com/SeaBebop/agent-fleet-plugin)  <br>
 - [x] **Documentation updated**
 - [x] **Tested locally** – Works on my machine
 ## Cybersecurity Projects
